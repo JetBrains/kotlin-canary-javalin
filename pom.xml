@@ -555,6 +555,26 @@
 
     <profiles>
         <profile>
+            <id>kotlin-user-project-cache-redirector</id>
+            <activation>
+                <property>
+                    <name>cache_redirector</name>
+                </property>
+            </activation>
+            <repositories>
+                <repository>
+                    <id>central</id>
+                    <url>https://cache-redirector.jetbrains.com/repo.maven.apache.org/maven2</url>
+                </repository>
+            </repositories>
+            <pluginRepositories>
+                <pluginRepository>
+                    <id>central</id>
+                    <url>https://cache-redirector.jetbrains.com/repo.maven.apache.org/maven2</url>
+                </pluginRepository>
+            </pluginRepositories>
+        </profile>
+        <profile>
             <id>kotlin-user-project-test-excludes</id>
             <activation>
                 <property>

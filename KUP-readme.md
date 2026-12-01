@@ -21,6 +21,7 @@ The properties are passed as Maven system properties (`-D`), not as Gradle prope
 | `kotlin_language_version`       | `-language-version` of the Kotlin compiler.                                                  |
 | `kotlin_api_version`            | `-api-version` of the Kotlin compiler.                                                       |
 | `kotlin_additional_cli_options` | Additional Kotlin compiler options separated by spaces, e.g. `-nowarn -Xdetailed-perf`.      |
+| `cache_redirector`              | Downloads Maven Central artifacts through cache-redirector (set on CI).                      |
 
 The properties are handled by profiles in the root `pom.xml` (`kotlin-user-project-*`).
 A profile is activated only if its property is set to a non-empty value, so an empty value is the same as not passing the property.
