@@ -8,5 +8,6 @@
 **/TestWsBeforeAfter.java
 **/TestWsUpgrade.java
 **/TestWsRouting.java
+**/TestWsContext.java
 **/TestMockContext.java
 **/TestLogging.java
