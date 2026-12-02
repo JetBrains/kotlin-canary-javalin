@@ -7,5 +7,6 @@
 **/TestWebSocket.java
 **/TestWsBeforeAfter.java
 **/TestWsUpgrade.java
+**/TestWsRouting.java
 **/TestMockContext.java
 **/TestLogging.java
