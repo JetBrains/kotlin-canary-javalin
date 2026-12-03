@@ -9,5 +9,7 @@
 **/TestWsUpgrade.java
 **/TestWsRouting.java
 **/TestWsContext.java
+**/TestWsException.java
+**/TestWsLogging.java
 **/TestMockContext.java
 **/TestLogging.java
